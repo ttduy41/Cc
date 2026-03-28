@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Đầu Tiên Của Tôi</title>
+    <style>
+        /* CSS: Giúp trang web trông đẹp hơn */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 2rem 0;
+        }
+        section {
+            padding: 2rem;
+            background: white;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chào mừng đến với Website của tôi!</h1>
+        <p>Học lập trình thật thú vị.</p>
+    </header>
+
+    <section>
+        <h2>Giới thiệu</h2>
+        <p>Đây là trang web đơn giản được tạo bằng HTML, CSS và JavaScript.</p>
+        <p id="message">Hãy nhấn nút bên dưới để thấy điều bất ngờ!</p>
+        <button onclick="changeText()">Nhấn vào đây!</button>
+    </section>
+
+    <script>
+        // JavaScript: Tạo sự tương tác
+        function changeText() {
+            const msg = document.getElementById("message");
+            msg.innerHTML = "🎉 Chúc mừng! Bạn vừa thực thi mã JavaScript đầu tiên!";
+            msg.style.color = "blue";
+            msg.style.fontWeight = "bold";
+        }
+    </script>
+
+</body>
+</html>
